@@ -1,0 +1,116 @@
+.main_login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.con_login {
+  border: 2px solid black;
+  border-radius: 5px;
+  height: 500px;
+  width: 500px;
+  background-color: white;
+}
+
+.username,
+.password {
+  font-size: 20px;
+}
+
+.username
+{
+    width: 280px;
+}
+
+.password_eye {
+  position: relative;
+  display: inline-block;
+}
+
+.password_eye .password {
+  padding-right: 36px;
+}
+
+.eye_button {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.eye_button:hover {
+  cursor: pointer;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.Home_enter {
+  font-size: 30px;
+  text-decoration: none;
+  color: white;
+  border-radius: 5px;
+  background-color: blue;
+}
+
+.Home_enter:hover {
+  cursor: pointer;
+  background-color: blue;
+}
+
+.error {
+  color: red;
+  font-size: 25px;
+}
+
+.names {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.second_names {
+  margin-top: 10px;
+  font-size: 20px;
+  background-color: aqua;
+  border: 2px solid black;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.second_names:hover {
+  cursor: pointer;
+}
+
+.saved_name {
+  line-height: 1;
+}
+
+.delete_name {
+  border: 1px solid black;
+  background-color: red;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.delete_name:hover {
+  cursor: pointer;
+  background-color: rgba(221, 17, 17, 0.938);
+}

@@ -1,0 +1,162 @@
+.details_page {
+  min-height: 100vh;
+  background-color: aqua;
+  color: #231f1a;
+  padding: 24px;
+}
+.details_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  position: sticky;
+  top: 0;
+  
+  padding: 12px 0;
+  z-index: 5;
+}
+
+.details_title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.details_back {
+  text-decoration: none;
+  color: #231f1a;
+  border: 1px solid #231f1a;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.details_header_actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.details_counts {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.details_count_item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #231f1a;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.details_count_icon {
+  font-size: 18px;
+}
+
+.details_count_num {
+  font-weight: 600;
+}
+
+.details_error,
+.details_empty,
+.details_loading {
+  margin: 16px 0;
+  font-size: 16px;
+}
+
+.details_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.details_card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 350px;
+  height: 450px;
+}
+
+.details_image {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.details_info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.details_name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.details_desc {
+  font-size: 14px;
+  color: #5d544a;
+}
+
+.details_price {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.details_actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.details_btn {
+  flex: 1;
+  border: 1px solid #231f1a;
+  background: transparent;
+  color: #231f1a;
+  padding: 8px 10px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.details_btn.active {
+  background: #231f1a;
+  color: #ffffff;
+}
+
+.details_icon {
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .details_page {
+    padding: 18px;
+  }
+
+  .details_header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .details_header_actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

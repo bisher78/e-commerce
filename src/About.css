@@ -1,0 +1,74 @@
+.img_con
+{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.bar
+{
+    width: 90%;
+    height: 70px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.bar_con
+{
+    display: flex;
+    justify-content: center;
+}
+
+.Home,.About
+{
+    padding: 0 30px;
+text-decoration: none;
+color: white;
+font-size: 20px;
+height: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.Home:hover,.About:hover,.LogIn:hover,.menu:hover
+{
+    background-color: gray;
+}
+
+.LogIn
+{
+    white-space: nowrap;
+    padding: 0 50px;
+    text-decoration: none;
+color: white;
+font-size: 20px;
+height: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.menu_main
+{
+height: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.menu
+{
+    height: 100%;
+    color:white;
+    font-size: 35px;
+padding: 0 30px;
+}
+
+.hi_name
+{
+    font-size: 20px;
+    color: white;
+}
